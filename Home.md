@@ -8,5 +8,5 @@
 * [💻 Integreren](www.google.com)
 
 ➡️ Navigeer door deze repository heen.
-* [🚩 Issues]()
+* [🚩 Issues](https://github.com/Finnvb/dont-repeat-yourself-component-building-block/issues)
 * [👨🏻‍💻 Code](https://github.com/Finnvb/dont-repeat-yourself-component-building-block)

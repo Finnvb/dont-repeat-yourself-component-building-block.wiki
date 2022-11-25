@@ -4,4 +4,9 @@ Tijdens de analysefase ben ik gaan kijken wat voor component ik wilde gaan bouwe
 
 Ik begon met het bekijken van voorbeelden van formulieren om inspiratie op te doen op websites zoals [Awwwards](https://www.awwwards.com/inspiration_search/?text=form). Ook heb ik gekeken naar [Best](https://medium.com/nextux/form-design-best-practices-9525c321d759) [Practices](https://xd.adobe.com/ideas/principles/web-design/best-practices-form-design/) bij het maken van een Form.
 
+## MVP
+
+Het Form component moet aan een aantal eisen voldoen om ervoor te zorgen dat het een volledig component is. Naast deze checklist moet het component ook voldoen aan de Definitions of Done die ik heb opgesteld.
+[x] Accessible (A11Y)
+
 ## Morphological chart

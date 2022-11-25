@@ -6,7 +6,7 @@ Ik begon met het bekijken van voorbeelden van formulieren om inspiratie op te do
 
 ## MVP
 
-Het `Form component` moet aan een aantal eisen voldoen om ervoor te zorgen dat het een volledig component is. Naast deze checklist moet het component ook voldoen aan de Definitions of Done die ik heb opgesteld.
+De `Form component` moet aan een aantal eisen voldoen om ervoor te zorgen dat het een volledig component is. Naast deze checklist moet het component ook voldoen aan de Definitions of Done die ik heb opgesteld.
 
 - [x] Accessible (A11Y)
 

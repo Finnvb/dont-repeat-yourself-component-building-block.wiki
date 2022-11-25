@@ -10,4 +10,14 @@ Het `Form component` moet aan een aantal eisen voldoen om ervoor te zorgen dat h
 
 - [x] Accessible (A11Y)
 
+
+## Definition of done
+
+De `Form component` moet ook voldoen aan de eisen van de definition of done. 
+
+- [x] Component is responsive
+- [x] Component gemaakt in de huisstijl van Ilojo Bar
+- [x] Component is getest
+
+
 ## Morphological chart

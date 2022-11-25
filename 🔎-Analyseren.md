@@ -1,1 +1,5 @@
-a
+Tijdens de analysefase ben ik gaan kijken wat voor component ik wilde gaan bouwen voor de Ilojo Bar website. Ik heb gekeken wat voor component er nog ontbrak in de component library. Ik heb daarom besloten om een Form component te bouwen. De opdrachtgever wilde graag dat gebruikers stories kunnen inzenden over de historie van de Ilojo Bar.
+
+## Research
+
+Ik begon met het bekijken van voorbeelden van formulieren om inspiratie op te doen. Ook heb ik gekeken naar (Best Practices)[https://xd.adobe.com/ideas/principles/web-design/best-practices-form-design/] bij het maken van een Form.

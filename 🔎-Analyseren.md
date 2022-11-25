@@ -2,4 +2,6 @@ Tijdens de analysefase ben ik gaan kijken wat voor component ik wilde gaan bouwe
 
 ## Research
 
-Ik begon met het bekijken van voorbeelden van formulieren om inspiratie op te doen. Ook heb ik gekeken naar [Best](https://medium.com/nextux/form-design-best-practices-9525c321d759) [Practices](https://xd.adobe.com/ideas/principles/web-design/best-practices-form-design/)bij het maken van een Form.
+Ik begon met het bekijken van voorbeelden van formulieren om inspiratie op te doen op websites zoals [Awwwards](https://www.awwwards.com/inspiration_search/?text=form). Ook heb ik gekeken naar [Best](https://medium.com/nextux/form-design-best-practices-9525c321d759) [Practices](https://xd.adobe.com/ideas/principles/web-design/best-practices-form-design/) bij het maken van een Form.
+
+## Morphological chart

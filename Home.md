@@ -1,0 +1,8 @@
+👋 Welcome to the dont-repeat-yourself-component-building-block wiki!
+
+Navigeer door deze repository heen.
+* (Analyse)[www.google.com]
+* (Ontwerp)[www.google.com]
+* (Bouwen)[www.google.com]
+* (Testen)[www.google.com]
+* (Integreren)[www.google.com]

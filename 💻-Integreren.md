@@ -1,1 +1,1 @@
-s
+De component library staat online op [npmjs.org](https://www.npmjs.com/package/ilojo-bar-components).

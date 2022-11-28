@@ -21,3 +21,7 @@ De `Form component` moet ook voldoen aan de eisen van de definition of done.
 
 
 ## Morphological chart
+
+Om een aantal designs te gaan schetsen, heb ik een morphological chart gemaakt. Hieronder kun je zien wat voor schets variaties er mogelijk zijn voor een `Form component`.
+
+![20221125_122642(1)](https://user-images.githubusercontent.com/26089533/204242396-1b7b693b-e51e-47fb-b671-26a1582f50cf.jpg)

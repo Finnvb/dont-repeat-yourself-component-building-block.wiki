@@ -15,4 +15,6 @@ Ik heb een atomic design schets gemaakt van de `form component`. Hierin staan de
 
 ![afbeelding](https://user-images.githubusercontent.com/26089533/204245696-1e4c5f76-afda-46da-b1dc-98ce44a0c51c.png)
 
+![afbeelding](https://user-images.githubusercontent.com/26089533/204245938-38925e3b-2035-4e44-99b1-4d89c802cc3d.png)
+
 

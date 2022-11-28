@@ -9,5 +9,10 @@ Ik heb een atomic design schets gemaakt van de `form component`. Hierin staan de
 ![20221125_133819](https://user-images.githubusercontent.com/26089533/204244842-a0e24867-ee11-4cc2-872e-ec3de8329c69.jpg)
 
 
-## Figma
+## Figma prototype
+
+![afbeelding](https://user-images.githubusercontent.com/26089533/204245608-bbc9c74d-d1fd-4aa5-b0dc-848cb1648d95.png)
+
+![afbeelding](https://user-images.githubusercontent.com/26089533/204245696-1e4c5f76-afda-46da-b1dc-98ce44a0c51c.png)
+
 

@@ -11,10 +11,7 @@ Ik heb een atomic design schets gemaakt van de `form component`. Hierin staan de
 
 ## Figma prototype
 
-![afbeelding](https://user-images.githubusercontent.com/26089533/204245608-bbc9c74d-d1fd-4aa5-b0dc-848cb1648d95.png)
+![Frame 1](https://user-images.githubusercontent.com/26089533/204247299-e8fcc1fe-5757-4269-a223-e7296c362c51.png)
 
-![afbeelding](https://user-images.githubusercontent.com/26089533/204245696-1e4c5f76-afda-46da-b1dc-98ce44a0c51c.png)
-
-![afbeelding](https://user-images.githubusercontent.com/26089533/204245938-38925e3b-2035-4e44-99b1-4d89c802cc3d.png)
 
 

@@ -6,7 +6,7 @@ Ik heb gewerkt lettend op atomic design. Zo heb ik de bestanden opgesplitst in a
 
 Zo ziet de bestanden structuur eruit:
 
-![afbeelding](https://user-images.githubusercontent.com/26089533/204279042-07024c5f-b3a6-475c-9b76-f91a7f5ed6a3.png)
+![afbeelding](https://user-images.githubusercontent.com/26089533/204506210-1852e833-8d61-4c1f-bf3b-cc79fe8d1ce7.png)
 
 
 ## Gebruikte tools
